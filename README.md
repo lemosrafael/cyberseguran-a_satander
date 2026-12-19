@@ -6,7 +6,7 @@ Este repositório documenta o laboratório prático de segurança ofensiva desen
 
 ---
 
-## 🛠️ Ambiente e Ferramentas Utilizadas
+## Ambiente e Ferramentas Utilizadas
 * **Máquina Atacante:** Kali Linux
 * **Máquina Alvo:** Metasploitable 2 (Ambiente Virtualizado)
 * **Nmap:** Descoberta de hosts, portas abertas e serviços
@@ -14,7 +14,7 @@ Este repositório documenta o laboratório prático de segurança ofensiva desen
 
 ---
 
-## 🚀 Passo a Passo da Execução
+## Passo a Passo da Execução
 
 ### 1. Reconhecimento da Rede (Nmap)
 Para identificar o endereço IP do alvo e os serviços vulneráveis ativos na rede local (`192.168.56.0/24`), foi executada a varredura:
@@ -25,7 +25,7 @@ sudo nmap -v -T4 -sS -sV -Pn --open 192.168.56.0/24
 
 **Resultado obtido:**
 *(Certifique-se de que o nome do arquivo abaixo seja igual ao print que você subiu na pasta `images`)*
-![Varredura Nmap](images/nmap.png)
+![Varredura Nmap](nmap.png)
 
 ---
 
@@ -45,11 +45,11 @@ medusa -h 192.168.56.101 -U wordlists/users.txt -P wordlists/passwords.txt -M ft
 ```
 
 **Evidência da credencial encontrada:**
-![Resultado Medusa](images/medusa.png)
+![Resultado Medusa](medusa find.png)
 
 ---
 
-## 🔒 Medidas de Mitigação e Defesa
+## Medidas de Mitigação e Defesa
 Para proteger sistemas reais contra este tipo de ataque, recomenda-se:
 1. **Políticas de Senhas Fortes:** Exigir complexidade mínima e rotação periódica.
 2. **Bloqueio de Tentativas (Rate Limiting):** Utilizar ferramentas como o **Fail2Ban** para bloquear IPs após múltiplas falhas de login.
